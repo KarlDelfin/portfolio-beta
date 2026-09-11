@@ -86,7 +86,7 @@
         <ul>
           <li>
               <img src="../assets/images/portfolio-v1.webp" alt="Portfolio v1">
-              <a href="https://karldelfin.github.io/" target="_blank">
+              <a href="https://karldelfin.github.io/portfolio-v1/" target="_blank">
                   <p>Portfolio v1</p>
               </a>
           </li>
